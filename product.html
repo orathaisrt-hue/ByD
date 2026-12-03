@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>สินค้าทั้งหมด — Body Scent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="brand-logo">Body Scent</a>
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="product.html" class="active">สินค้าทั้งหมด</a>
+        <a href="order.html">สั่งซื้อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle-tag">The Collection</span>
+          <h1>คอลเลกชันความหอมทั้งหมด</h1>
+          <p>
+            เลือกชม Body Spray ขนาด 30ml, 100ml และ Roll-On ใน 4 อารมณ์ความหอมที่สะท้อนตัวตนของคุณ
+          </p>
+        </div>
+
+        <!-- Filter Buttons (Rendered by script.js) -->
+        <div id="filter-bar" class="filter-bar" role="group" aria-label="กรองสินค้าตามกลิ่น"></div>
+
+        <!-- Product Cards Grid (Rendered by script.js) -->
+        <div id="product-list" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">Body Scent</div>
+      <p class="footer-tagline">กลิ่นกายที่ใช่ สะท้อนตัวตนและอารมณ์ของคุณในทุกวัน</p>
+      <div class="footer-bottom">
+        &copy; 2026 Body Scent. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
